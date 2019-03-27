@@ -50,4 +50,58 @@ The motive of the player is to destroy the king of the other player if it does t
 ## User Interface
 The game is played on a chessboard, consisting of 64 squares: eight rows and eight columns. The squares are alternately light (white) and dark colored. The board must be laid down such that there is a black square in the lower-left corner. To facilitate notation of moves, all squares are given a name. From the view of the white player, the rows are numbered 1, 2, 3, 4, 5, 6, 7, 8; the lowest row has number 1, and the upper row has number 8. The columns are named, from left to right, a, b, c, d, e, f, g, h. A square gets a name, consisting of the combination of its column-letter and row-number, e.g., the square in the lower left corner (for white) is a1. <br/>
 <img width="700" alt="7" src="https://i.imgur.com/usih1O0.png">
+<br/>
+Alternately, the players make a move, starting with the white player (the player that plays with the white pieces.) A move consists of moving one of the pieces of the player to a different square, following the rules of movement for that piece - there is one special exception, named castling, where players move two pieces simultaneously. 
+<br/>
+A player can take a piece of the opponent by moving one of his own pieces to the square that contains a piece of the opponent. The opponents piece then is removed from the board, and out of play for the rest of the game. 
+## Assets
+### Images
+•	Images of different pieces <br/>
+•	Chess board (black and white) <br/>
+•	Background <br/>
+•	Players image <br/>
+### Audio
+•	Background sound <br/>
+•	Start, win, draw, lose game sound <br/>
+•	Pieces sound while moving or taking each turn. <br/>
 
+## List all file description
+
+
+File | Description
+------------ | -------------
+chessgui.h chessgui.cpp | The chessgui files provide the Graphical User Interface; you probably will not have to edit these files.
+chess.h chess.cpp  | This is the GUI frontend that you will modify. It contains functions to access the GUI such as placing pieces, highlighting squares, dealing with user mouse clicks, etc.
+messagebox.h messagebox.cpp inputbox.h inputbox.cpp buttonbox.h buttonbox.cpp  | Messagebox, inputbox, and buttonbox classes provide support for various simple dialog boxes. These functions are invoked using the Chess::messagebox, Chess::inputbox, and Chess::buttonbox functions.
+makefile | This example makefile has been included which will compile all the files provided. Please look through the makefile.
+chess.tgz  | A compressed tar file containing all the above files. You will need to download this file into your chess project directory and extract it.
+
+Functions used
+
+•		void top_label_set_text(const char *text); 
+This function sets the label at the top of the board. <br/>
+•	void bottom_label_set_text(const char *text); 
+This function sets the label at the bottom of the board. <br/>
+•	void info_area_clear(); 
+This function clears the information area of the UI. <br/>
+•	void info_area_put_text(const char *text); 
+This function adds the text into the information area of the UI. <br/>
+•	void input_box_clear(); 
+This function clears the input box of the UI. <br/>
+•	const char *input_box_get_text(); 
+This function returns the information that is in the input box. <br/>
+•	void place_piece(int c, int r, int piece);
+This function places a piece on the board at row r and column c. piece is an int cooresponding to which piece to place on the board. A list of these values can be found in the chess.h include file. <br/>
+•	void clear_piece(int c, int r);
+This function clears a piece on the board at row r and column c. <br/>
+•	void highlight_square(int c, int r, int color);
+This function places a highlight on a given square at row r and column c. color is the color to set the tile to. It is a hexidecimal number with the format 0xRRGGBB. (Note: BLUE_SQUARE defined in chessinclude.h is a good color to use). <br/>
+•	void unhighlight_square(int c, int r);
+This function removes a highlight from a given square. <br/>
+## Bugs 
+•	the game doesn’t get recorded at times <br/>
+•	the game doesn’t resume where it is paused. <br/>
+## Extensions
+•	Add storage options to record more number of games. <br/>
+•	Link the storage options with drives.<br/>
+•	Add more background themes and add various colours. <br/>
