@@ -13,4 +13,4 @@ The history of chess can be traced back nearly 1500 years, although the earliest
 <br />
 
 ## Game Screen and Flow
-![Diagram](blob:https://web.whatsapp.com/1fe7340f-dd5d-421d-8c55-af2a9303e8d3)
+![diagram](https://www.evernote.com/shard/s330/res/efaab1c8-a5c9-42a1-b21f-9cb129e8f823)
