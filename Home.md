@@ -13,4 +13,18 @@ The history of chess can be traced back nearly 1500 years, although the earliest
 <br />
 
 ## Game Screen and Flow
-![diagram](https://www.evernote.com/shard/s330/res/efaab1c8-a5c9-42a1-b21f-9cb129e8f823)
+![Diagram](https://i.imgur.com/kfQaCl2.png)
+## Gameplay of Chess
+1. Click either one player or two player <br />
+<img width="200" alt="1" src="https://i.imgur.com/bdNvftE.jpg">
+<br/>
+2. You will be assigned either black or white and you have to move pieces, every piece moves in a particular sequence. <br/>
+<img width="200" alt="2" src="https://i.imgur.com/b1MbDd3.jpg">
+<br/>
+3. Result of the game. <br />
+<img width="200" alt="3" src="https://i.imgur.com/ep6eaKw.jpg">
+<br/>
+4. You can also select options where you’ll get various features and you can change it on your own convenience. <br />
+<img width="200" alt="4" src="https://i.imgur.com/Nv7FVF7.jpg">
+<br/>
+
