@@ -76,27 +76,27 @@ messagebox.h messagebox.cpp inputbox.h inputbox.cpp buttonbox.h buttonbox.cpp  |
 makefile | This example makefile has been included which will compile all the files provided. Please look through the makefile.
 chess.tgz  | A compressed tar file containing all the above files. You will need to download this file into your chess project directory and extract it.
 
-Functions used
+## Functions used
 
-•		void top_label_set_text(const char *text); 
+•		`void top_label_set_text(const char *text); `
 This function sets the label at the top of the board. <br/>
-•	void bottom_label_set_text(const char *text); 
+•	`void bottom_label_set_text(const char *text); `
 This function sets the label at the bottom of the board. <br/>
-•	void info_area_clear(); 
+•	`void info_area_clear(); `
 This function clears the information area of the UI. <br/>
-•	void info_area_put_text(const char *text); 
+•	`void info_area_put_text(const char *text); `
 This function adds the text into the information area of the UI. <br/>
-•	void input_box_clear(); 
+•	`void input_box_clear(); `
 This function clears the input box of the UI. <br/>
-•	const char *input_box_get_text(); 
+•	`const char *input_box_get_text(); `
 This function returns the information that is in the input box. <br/>
-•	void place_piece(int c, int r, int piece);
+•	`void place_piece(int c, int r, int piece);`
 This function places a piece on the board at row r and column c. piece is an int cooresponding to which piece to place on the board. A list of these values can be found in the chess.h include file. <br/>
-•	void clear_piece(int c, int r);
+•	`void clear_piece(int c, int r);`
 This function clears a piece on the board at row r and column c. <br/>
-•	void highlight_square(int c, int r, int color);
+•	`void highlight_square(int c, int r, int color);`
 This function places a highlight on a given square at row r and column c. color is the color to set the tile to. It is a hexidecimal number with the format 0xRRGGBB. (Note: BLUE_SQUARE defined in chessinclude.h is a good color to use). <br/>
-•	void unhighlight_square(int c, int r);
+•	`void unhighlight_square(int c, int r);`
 This function removes a highlight from a given square. <br/>
 ## Bugs 
 •	the game doesn’t get recorded at times <br/>
