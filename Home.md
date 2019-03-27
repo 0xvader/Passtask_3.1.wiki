@@ -44,3 +44,10 @@ The rules of chess may seem complicated at first, but they're actually quite sim
 Each player will get its chances, the player can only move a piece at a time.<br/>
 Every pieces have different sequences as mentioned above.<br/>
 The motive of the player is to destroy the king of the other player if it does then the person wins the game.<br/>
+<img width="350" alt="6" src="https://i.imgur.com/dqX9DlF.jpg">
+<br/>
+
+## User Interface
+The game is played on a chessboard, consisting of 64 squares: eight rows and eight columns. The squares are alternately light (white) and dark colored. The board must be laid down such that there is a black square in the lower-left corner. To facilitate notation of moves, all squares are given a name. From the view of the white player, the rows are numbered 1, 2, 3, 4, 5, 6, 7, 8; the lowest row has number 1, and the upper row has number 8. The columns are named, from left to right, a, b, c, d, e, f, g, h. A square gets a name, consisting of the combination of its column-letter and row-number, e.g., the square in the lower left corner (for white) is a1. <br/>
+<img width="700" alt="7" src="https://i.imgur.com/usih1O0.png">
+
